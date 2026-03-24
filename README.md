@@ -1,6 +1,25 @@
 # Charge Point Status Reporter  
 **Task 01 — ESP32 / ESP-IDF / Wokwi Simulation**
 
+## Repository
+- https://github.com/Atakos254/ESP32_ChargePoint
+
+## Quick setup
+1. Clone:
+```bash
+git clone https://github.com/Atakos254/ESP32_ChargePoint.git
+cd ESP32_ChargePoint
+```
+2. Build (ESP-IDF):
+```bash
+idf.py set-target esp32
+idf.py build
+```
+3. Flash:
+```bash
+idf.py -p COMx flash monitor
+```
+
 ## Overview
 This project implements a minimal ESP32-based charge-point status node using **ESP-IDF v5.x** in **C**. The node connects to Wi-Fi in station mode, publishes charger telemetry to an MQTT broker every 5 seconds, subscribes to remote command messages, updates charger state accordingly, and reflects state changes on an RGB LED.
 
