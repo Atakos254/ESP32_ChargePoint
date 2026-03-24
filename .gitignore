@@ -1,0 +1,32 @@
+# Build artifacts
+/build/
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.map
+*.d
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.clang-format
+sdkconfig.old

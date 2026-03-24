@@ -1,0 +1,34 @@
+menu "Charge Point Configuration"
+
+config WIFI_SSID
+    string "Default WiFi SSID"
+    default "Wokwi-GUEST"
+    help
+        Default Wi-Fi SSID used when no saved credentials are found in NVS.
+
+config WIFI_PASSWORD
+    string "Default WiFi Password"
+    default ""
+    help
+        Default Wi-Fi password used when no saved credentials are found in NVS.
+
+config MQTT_BROKER_URI
+    string "MQTT Broker URI"
+    default "mqtt://broker.hivemq.com"
+    help
+        MQTT broker URI used by the firmware.
+
+config DEVICE_ID
+    string "Device ID"
+    default "CHJ-ESP32-001"
+    help
+        Unique ID used to build MQTT topics and identify the device.
+
+config PUBLISH_PERIOD_S
+    int "MQTT Publish Period (seconds)"
+    default 5
+    range 1 60
+    help
+        Interval in seconds between telemetry publishes.
+
+endmenu
